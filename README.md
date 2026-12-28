@@ -6,7 +6,7 @@ A Claude Desktop-style theme for T3 Code, with light and dark variants. Assistan
 
 ```sh
 mkdir -p ~/.t3/userdata/themes
-curl -fsSL https://raw.githubusercontent.com/wozozo/t3-theme-claude-desktop/main/claude-desktop-gothic.json \
+curl -fsSL https://raw.githubusercontent.com/wozozo/t3code-theme-claude-desktop/main/claude-desktop-gothic.json \
   -o ~/.t3/userdata/themes/claude-desktop-gothic.json
 ```
 
