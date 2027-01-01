@@ -12,6 +12,19 @@ curl -fsSL https://raw.githubusercontent.com/wozozo/t3code-theme-claude-desktop/
 
 Then select **Claude Desktop Gothic** in Settings → Appearance.
 
+### Use a local clone
+
+To have edits and `git pull` apply without copying the file, link the whole themes directory to a clone. T3 Code ignores theme files that are symlinks themselves, so link the directory, not the JSON file.
+
+`~/.t3/userdata/themes` must not exist yet. If it does, move any themes you want to keep into the clone, then remove the directory.
+
+```sh
+git clone https://github.com/wozozo/t3code-theme-claude-desktop.git
+ln -s "$PWD/t3code-theme-claude-desktop" ~/.t3/userdata/themes
+```
+
+Themes you publish from T3 Code are then written to the clone.
+
 ---
 
 Unofficial. Not affiliated with Anthropic or T3 Code.
